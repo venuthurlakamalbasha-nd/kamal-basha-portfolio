@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 6991 >> stream
+0.040 0.090 0.160 rg BT /F2 20 Tf 1 0 0 1 48 754 Tm (VENUTHURLA KAMAL BASHA) Tj ET
+0.000 0.490 0.650 rg BT /F2 9.5 Tf 1 0 0 1 48 737 Tm (DATA ANALYST  |  DATA SCIENTIST  |  AI & GENAI DEVELOPER) Tj ET
+0.250 0.330 0.420 rg BT /F1 8.5 Tf 1 0 0 1 48 723 Tm (Bengaluru, Karnataka, India   |   venuthurlakamalbasha@gmail.com   |   github.com/venuthurlakamalbasha-nd) Tj ET
+0.000 0.490 0.650 RG 1.2 w 48 713 m 564 713 l S
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 694 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 690 m 564 690 l S
+0.140 0.190 0.260 rg BT /F1 9 Tf 1 0 0 1 48 676.5 Tm (Computer Science and Engineering graduate passionate about Data Analytics, Machine Learning, and Generative AI.) Tj ET
+0.140 0.190 0.260 rg BT /F1 9 Tf 1 0 0 1 48 664.0 Tm (Enjoys transforming raw data into meaningful insights and developing intelligent applications that solve real-world problems.) Tj ET
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 644.5 Tm (EXPERIENCE & TRAINING) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 640.5 m 564 640.5 l S
+0.050 0.100 0.180 rg BT /F2 9.5 Tf 1 0 0 1 48 627.0 Tm (Data Science Trainee  -  QSpiders \(Bengaluru\)) Tj ET
+0.300 0.380 0.480 rg BT /F1 8.5 Tf 1 0 0 1 48 615.0 Tm (Feb 2026 - Dec 2026) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.7 Tf 1 0 0 1 56 603.0 Tm (- Structured hands-on training across Python, SQL, NumPy, Pandas, exploratory data analysis, and Machine Learning.) Tj ET
+0.050 0.100 0.180 rg BT /F2 9.5 Tf 1 0 0 1 48 585.5 Tm (Data Science & Machine Learning Intern  -  Infineez Solutions) Tj ET
+0.300 0.380 0.480 rg BT /F1 8.5 Tf 1 0 0 1 48 573.5 Tm (Jun 2025 - Aug 2025) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.7 Tf 1 0 0 1 56 561.5 Tm (- Practical internship applying data science and machine learning workflows to structured problem solving.) Tj ET
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 541.0 Tm (EDUCATION) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 537.0 m 564 537.0 l S
+0.140 0.190 0.260 rg BT /F2 9.2 Tf 1 0 0 1 48 523.5 Tm (B.Tech in Computer Science & Engineering  -  SKU College of Engineering & Technology \(2023 - 2026\)) Tj ET
+0.140 0.190 0.260 rg BT /F2 9.2 Tf 1 0 0 1 48 510.0 Tm (Diploma in Computer Engineering  -  Government Polytechnic \(2020 - 2023\)) Tj ET
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 489.5 Tm (ACHIEVEMENT) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 485.5 m 564 485.5 l S
+0.140 0.190 0.260 rg BT /F1 9 Tf 1 0 0 1 52 472.0 Tm (- 2nd Prize, Paper Presentation, PRESTO 2K25, National Level Technical Symposium.) Tj ET
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 451.5 Tm (TECHNICAL SKILLS) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 447.5 m 564 447.5 l S
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 434.0 Tm (Programming: Python, SQL) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 421.2 Tm (Data Analytics: NumPy, Pandas, Data Cleaning, EDA, Data Transformation, Data Visualization, Statistical Analysis) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 408.4 Tm (Data Visualization: Power BI, Matplotlib, Seaborn) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 395.59999999999997 Tm (Databases: MySQL 8.0, SQLite, Oracle SQL, PostgreSQL \(documented dialect notes\)) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 382.79999999999995 Tm (Machine Learning: Scikit-learn, Regression, Classification, Clustering, Feature Engineering, Model Evaluation) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 369.99999999999994 Tm (Deep Learning: CNN, RNN, LSTM, Transformers, PyTorch, TensorFlow) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 357.19999999999993 Tm (Generative AI: LLMs, Prompt Engineering, RAG, LangChain, LangGraph, LlamaIndex, Embeddings, Vector DBs, AI Agents) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.9 Tf 1 0 0 1 48 344.3999999999999 Tm (Developer Tools: Git, GitHub, Linux, Flask, FastAPI) Tj ET
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 324.5999999999999 Tm (SELECTED PROJECTS) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 320.5999999999999 m 564 320.5999999999999 l S
+0.140 0.190 0.260 rg BT /F2 9.1 Tf 1 0 0 1 48 307.0999999999999 Tm (WorkMind AI  |  Generative AI, RAG, LLM, Python, React, LangChain/LangGraph, Vector Database) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 295.0999999999999 Tm (- Enterprise knowledge assistant concept designed for document ingestion, semantic vector search, and grounded Q&A.) Tj ET
+0.140 0.190 0.260 rg BT /F2 9.1 Tf 1 0 0 1 48 281.5999999999999 Tm (AI-Based Stock Market Sentiment Analysis & Prediction System  |  Python, FinBERT, CNN, OpenCV, Flask, SQLite) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 269.5999999999999 Tm (- Hybrid research pipeline combining RSI/MACD/Bollinger Bands, FinBERT sentiment, and CNN candlestick analysis.) Tj ET
+0.140 0.190 0.260 rg BT /F2 9.1 Tf 1 0 0 1 48 256.0999999999999 Tm (Face Recognition-Based Attendance System  |  Python, OpenCV, CNN, Pandas) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 244.0999999999999 Tm (- Real-time user registration, face detection/recognition, and automated attendance CSV record management.) Tj ET
+0.140 0.190 0.260 rg BT /F2 9.1 Tf 1 0 0 1 48 230.5999999999999 Tm (Machine Learning Suite \(github.com/venuthurlakamalbasha-nd/My_Machine_Learning_Journey\)) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 218.5999999999999 Tm (- Customer Churn \(Logistic CV F1: 0.728, Test Acc: 77.6%\), Segmentation \(k=4, Silhouette: 0.751\),) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 206.7999999999999 Tm (  House Price Prediction \(Linear CV R2: 0.936, Test R2: 0.944, MAE: 7.59\), Diabetes Prediction \(OpenML pipeline\).) Tj ET
+0.140 0.190 0.260 rg BT /F2 9.1 Tf 1 0 0 1 48 193.2999999999999 Tm (Data Analytics & SQL Projects \(my_pandas_journey, my_sql_journey, My_Numpy_Journey\)) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 181.2999999999999 Tm (- Pandas: Sales, Employee, Student Performance EDA. SQL \(MySQL 8.0\): Banking, E-Commerce, Employee, Student DBs.) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 56 169.4999999999999 Tm (- NumPy: Vectorized Sales Data Analysis & Student Marks Analysis mini-projects.) Tj ET
+0.000 0.490 0.650 rg BT /F2 10 Tf 1 0 0 1 48 148.9999999999999 Tm (PUBLIC GITHUB LEARNING REPOSITORIES \(BRANCH: MAIN\)) Tj ET
+0.800 0.850 0.900 RG 0.6 w 48 144.9999999999999 m 564 144.9999999999999 l S
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 52 131.4999999999999 Tm (- my_python_journey \(52 Python files, 7 modules\)     - my_sql_journey \(179 SQL scripts, 17 modules\)) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 52 119.29999999999988 Tm (- my_pandas_journey \(121 Python files, 15 modules\)   - My_Numpy_Journey \(105 Python files, 10 modules\)) Tj ET
+0.140 0.190 0.260 rg BT /F1 8.6 Tf 1 0 0 1 52 107.09999999999988 Tm (- My_Machine_Learning_Journey \(111 Python files, 17 modules, Flask & FastAPI examples\)) Tj ET
+0.450 0.520 0.600 rg BT /F1 7.2 Tf 1 0 0 1 48 36 Tm (Generated strictly from verified portfolio information. Replace public/Venuthurla_Kamal_Basha_Resume.pdf with your original PDF anytime.) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+7439
+%%EOF

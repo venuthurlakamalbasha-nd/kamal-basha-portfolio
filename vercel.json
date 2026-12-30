@@ -1,0 +1,22 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!assets/|images/|favicon\\.svg|robots\\.txt|sitemap\\.xml|.*\\.pdf).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)\\.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline" }
+      ]
+    }
+  ]
+}
